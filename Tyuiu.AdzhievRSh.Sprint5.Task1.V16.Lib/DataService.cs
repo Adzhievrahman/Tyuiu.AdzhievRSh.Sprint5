@@ -18,7 +18,7 @@ namespace Tyuiu.AdzhievRSh.Sprint5.Task1.V16.Lib
                     result = 0;
                 }
 
-                lines.Add(Math.Round(result, 2).ToString(CultureInfo.InvariantCulture));
+                lines.Add(Math.Round(result, 2).ToString("F2", CultureInfo.GetCultureInfo("ru-RU")));
             }
 
             File.WriteAllLines(path, lines);
